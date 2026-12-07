@@ -1,5 +1,5 @@
 <?php
-include("conexion.php");
+include("conexionphp.html");
 
 $total_libros     = $conn->query("SELECT COUNT(*) AS total FROM libros")->fetch_assoc()['total'];
 $total_prestamos  = $conn->query("SELECT COUNT(*) AS total FROM Prestamos")->fetch_assoc()['total'];
